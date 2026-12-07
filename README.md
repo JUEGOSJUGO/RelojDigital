@@ -10,7 +10,7 @@ Reloj digital de 24 horas hecho con circuitos integrados TTL, sin microcontrolad
 - Cada 74LS90 cuenta en BCD y cada 74LS47 decodifica la salida para su display de 7 segmentos.
 - Los contadores de segundos y minutos reinician a 6 en las decenas (QB y QC a R0), y las horas reinician al llegar a 24.
 - SW2 y SW3 aceleran los minutos (unidades y decenas) para ajustar la hora.
-- En el esquema los displays están ordenados de segundos (arriba) a horas (abajo), por cómo acomoda los componentes Circuit Wizard.
+- En el esquema los displays están ordenados de segundos (arriba) a horas (abajo)
 
 <!--
 ## Materiales
