@@ -15,10 +15,3 @@ Reloj digital de 24 horas hecho con circuitos integrados TTL, sin microcontrolad
 - En el esquema los displays están ordenados de segundos (arriba) a horas (abajo), por cómo acomoda los componentes Circuit Wizard.
 
 ## Materiales
-- [lista: 1x NE555, 6x 74LS90, 6x 74LS47, 6 displays, resistencias, etc.]
-
-## Resultado
-[link o foto/video del reloj funcionando]
-
-## Problemas y solución
-[el problema del tercer display al llegar a 6 y cómo lo resolviste]
